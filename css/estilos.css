@@ -1,0 +1,119 @@
+*{
+    border: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+body{
+    background-color: hsl(30, 54%, 90%);
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.titulos{
+    font-family: 'Young Serif', serif;
+    font-weight: lighter;
+    width: 100%;
+    text-align: left;
+}
+
+hr{
+    border: 1px solid hsla(30, 10%, 34%, .3);
+}
+
+.titulos_h2{
+    font-family: 'Young Serif', serif;
+    font-weight: lighter;
+    width: 100%;
+    text-align: left;
+    color: hsl(14, 45%, 36%);
+}
+
+.escrito{
+    font-family: "Outfit", sans-serif;
+    color: hsl(30, 10%, 34%);
+}
+
+div.contenedor{
+    background-color: white;
+    display: flex;
+    flex-flow: column;
+    align-items: center;
+    gap: 25px;
+    max-width: 725px;
+    border-radius: 15px;
+    margin: 100px auto 100px;
+    padding: 35px;
+}
+
+div.omelette img{
+    width: 100%;
+    border-radius: 15px;
+}
+
+div.contenedor p{
+    width: 100%;
+}
+
+div.preparacion{
+    width: 100%;
+    background-color: hsl(330, 100%, 98%);
+    border-radius: inherit;
+    padding: 20px;
+}
+
+div.preparacion h3{
+    font-family: "Outfit", sans-serif;
+    color: hsl(332, 51%, 32%);
+}
+
+.escrito li{
+    margin-bottom: 10px;
+    padding-left: 20px;
+}
+
+.escrito span{
+    color: hsla(24, 5%, 18%, .8);
+    font-weight: 600;
+}
+
+ol li::marker{
+    color: hsl(14, 45%, 36%);
+    font-weight: 900;
+}
+
+div.ingredientes{
+    width: 100%;
+    padding: 0;
+}
+
+div.instrucciones{
+    width: 100%;
+    padding: 0;
+}
+
+div.nutricion{
+    width: 100%;
+    padding: 0;
+}
+
+.tabla_info{
+    width: 100%;
+    
+}
+
+.tabla_info td{
+    padding: 12px 25px;
+    border-bottom: 1px solid hsla(30, 10%, 34%, .3);
+}
+
+.tabla_info tr:last-child td{
+    border-bottom: none;
+}
+
+td.segunda_columna{
+    color: hsl(14, 45%, 36%);
+    font-weight: bolder;
+}
